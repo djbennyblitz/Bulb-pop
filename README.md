@@ -1,2 +1,0 @@
-# Bulb-pop
-Christmas-Game
